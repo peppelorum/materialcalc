@@ -1,0 +1,16 @@
+[project]
+name = "materialcalc"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "rectpack>=0.2",
+    "streamlit>=1.30",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

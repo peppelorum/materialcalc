@@ -1,0 +1,56 @@
+{
+  "parts": [
+    {
+      "name": "baksidan",
+      "width": 180.0,
+      "height": 42.0,
+      "per_unit": 2
+    },
+    {
+      "name": "lock",
+      "width": 180.0,
+      "height": 60.0,
+      "per_unit": 2
+    },
+    {
+      "name": "sida",
+      "width": 60.0,
+      "height": 42.0,
+      "per_unit": 2
+    }
+  ],
+  "stock": [
+    {
+      "width": 200.0,
+      "height": 100.0,
+      "cost": 1500,
+      "max_count": 0
+    },
+    {
+      "width": 250.0,
+      "height": 125.0,
+      "cost": 2000,
+      "max_count": 0
+    },
+    {
+      "width": 300.0,
+      "height": 150.0,
+      "cost": 2500,
+      "max_count": 0
+    },
+    {
+      "width": 400.0,
+      "height": 200.0,
+      "cost": 3000,
+      "max_count": 0
+    }
+  ],
+  "constraints": {
+    "kerf": 2.0,
+    "edge_trim": 0.0,
+    "allow_rotation": true,
+    "guillotine": true,
+    "objective": "min_cost",
+    "units_to_build": 1
+  }
+}

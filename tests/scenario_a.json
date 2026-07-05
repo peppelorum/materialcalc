@@ -1,0 +1,21 @@
+{
+  "units": 1,
+  "parts": [
+    {"name": "side_panel", "width": 180, "height": 60, "per_unit": 2},
+    {"name": "top_bottom", "width": 180, "height": 42, "per_unit": 2},
+    {"name": "end_piece", "width": 60, "height": 42, "per_unit": 2}
+  ],
+  "stock": [
+    {"width": 200, "height": 100},
+    {"width": 250, "height": 125},
+    {"width": 300, "height": 150},
+    {"width": 400, "height": 200}
+  ],
+  "constraints": {
+    "kerf": 0,
+    "allow_rotation": true,
+    "guillotine": true,
+    "edge_trim": 0,
+    "objective": "min_area"
+  }
+}
